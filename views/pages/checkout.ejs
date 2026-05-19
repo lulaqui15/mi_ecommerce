@@ -1,0 +1,51 @@
+<%- include('../partials/header') %>
+
+    <main>
+
+        <a href="/cart">← Volver al carrito</a>
+        <h1>Finalizar Compra</h1>
+
+        <section class="carrito-lista">
+            <h2>Resumen de tu pedido</h2>
+
+            <article>
+                <img src="/whiskey.png" alt="Whiskey Jack Daniels">
+                <div>
+                    <h3>Whiskey Jack Daniels Honey Botella 750ml</h3>
+                    <p>Cantidad: 1</p>
+                </div>
+                <p class="precio">19.900 puntos</p>
+            </article>
+
+            <article>
+                <img src="/combo.png" alt="Combo Hamburguesa">
+                <div>
+                    <h3>1 Combo Hamburguesa</h3>
+                    <p>Cantidad: 1</p>
+                </div>
+                <p class="precio">5.000 puntos</p>
+            </article>
+
+            <article>
+                <img src="/cocaCola.png" alt="Coca Cola">
+                <div>
+                    <h3>Coca Cola Lata 220ml Pack Original x8</h3>
+                    <p>Cantidad: 2</p>
+                </div>
+                <p class="precio">1.520 puntos</p>
+            </article>
+
+        </section>
+
+        <div class="carrito-total">
+            <p><strong>Total de Puntos: 26.420</strong></p>
+        </div>
+
+        <div class="carrito-acciones">
+            <a href="/cart"><button>Volver al carrito</button></a>
+            <button>Confirmar Compra</button>
+        </div>
+
+    </main>
+
+<%- include('../partials/footer') %>

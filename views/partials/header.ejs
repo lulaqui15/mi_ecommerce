@@ -1,0 +1,33 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>MiEcommerce</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+    <a href="/"><strong>Mi</strong>Ecommerce</a>
+    <input type="search" placeholder="Buscar productos...">
+<nav>
+    <a href="/cart">🛒</a>
+    <% if (usuario) { %>
+        <div class="mini-menu-container">
+            <button class="mini-menu-btn">  <img src="/olivia.png" alt="Olivia"> <%= usuario %></button>
+            <div class="mini-menu">
+                <p><img src="/olivia.png" alt="Olivia" class="mini-menu-avatar"> <strong><%= usuario %></strong></p>
+                <a href="#">Inicio</a>
+                <a href="#">Mis Compras</a>
+                <a href="#">Favoritos</a>
+                <a href="#">Historial</a>
+                <a href="#">Cambiar a Tema Oscuro</a>
+            </div>
+        </div>
+    <% } else { %>
+        <a href="/login">Iniciar Sesión</a>
+        <a href="/register">Registrarse</a>
+    <% } %>
+</nav>
+</header>  
+<script src="/main.js"></script>

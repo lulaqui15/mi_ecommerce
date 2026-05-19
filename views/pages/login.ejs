@@ -1,0 +1,22 @@
+<%- include('../partials/header') %>
+
+    <main class="login-page">
+        <h1>¡Hola!</h1>
+
+        <form action="/login" method="POST">
+
+            <label for="usuario">Tu nombre de usuario</label>
+            <input type="text" id="usuario" name="usuario" placeholder="Tu nombre de usuario" required>
+
+            <label for="password">Tu contraseña</label>
+            <input type="password" id="password" name="password" placeholder="Tu contraseña" required>
+
+            <button type="submit">Iniciar Sesión</button>
+
+        </form>
+
+        <a href="/register">¿No tenés cuenta? Registrate</a>
+
+    </main>
+
+<%- include('../partials/footer') %>
